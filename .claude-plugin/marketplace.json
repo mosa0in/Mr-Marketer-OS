@@ -1,0 +1,13 @@
+{
+  "name": "mr-marketer-marketplace",
+  "owner": {
+    "name": "mosa0in"
+  },
+  "plugins": [
+    {
+      "name": "mr-marketer",
+      "source": "./",
+      "description": "Mr. Marketer OS — 12 Arabic marketing skills"
+    }
+  ]
+}
