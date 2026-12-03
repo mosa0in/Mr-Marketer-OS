@@ -1,0 +1,2 @@
+PASS: plugin manifest parses; 12 skill folders with matching names, explicit invocation flag, constitution reference, QA gate; 5 core files.
+NOT RUN: Claude Code installation/runtime or LLM behavioral acceptance tests.
