@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mr-marketer",
+  "version": "1.1.0",
+  "description": "Arabic marketing workflows with 12 skills and a shared knowledge core",
+  "repository": "https://github.com/mosa0in/Mr-Marketer-OS",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mr. Marketer OS",
+        "shortDescription": "12 Arabic marketing skills",
+        "longDescription": "Strategy, brand, copywriting, creative direction, media buying, growth, analytics and more.",
+        "developerName": "mosa0in",
+        "category": "Productivity"
+      }
+    }
+  }
+}

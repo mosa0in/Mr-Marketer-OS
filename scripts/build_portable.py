@@ -10,7 +10,9 @@ ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 MODES = ("strategy", "critical", "brainstorm", "copywriter", "creative",
          "brand", "media-buyer", "analytics", "growth", "business", "seo", "run")
-CORE = ("constitution.md", "knowledge.md", "conflicts.md", "metrics.md", "sources.md")
+CORE = ("constitution.md", "knowledge.md", "conflicts.md", "metrics.md", "sources.md",
+        "short-form-content.md", "short-form-measurement.md", "content-positioning-and-conversion.md",
+        "youtube-strategy-and-packaging.md", "lesson-source-register.md")
 
 def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -68,7 +70,7 @@ def main():
     shutil.copytree(skills, plugin / "skills")
     manifest = {
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-        "name": "mr-marketer", "version": "1.0.0",
+        "name": "mr-marketer", "version": "1.1.0",
         "description": "Arabic marketing workflows with 12 skills and a shared knowledge core",
         "repository": "https://github.com/mosa0in/Mr-Marketer-OS",
         "extensions": {"com.openai": {"interface": {
@@ -84,6 +86,8 @@ def main():
                             "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
                             "category": "Productivity"}]}
     write(market / ".agents" / "plugins" / "marketplace.json", json.dumps(catalog, indent=2) + "\n")
+    catalog["plugins"][0]["source"]["path"] = "./dist/openai-marketplace/plugins/mr-marketer"
+    write(ROOT / ".agents" / "plugins" / "marketplace.json", json.dumps(catalog, indent=2) + "\n")
     archive(plugin, DIST / "mr-marketer-openai.zip")
     sections = ["# Mr. Marketer OS — portable reference\n"
                 "Use the named mode only when requested; apply the shared core first. "

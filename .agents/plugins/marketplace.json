@@ -1,0 +1,20 @@
+{
+  "name": "mr-marketer-marketplace",
+  "interface": {
+    "displayName": "Mr. Marketer OS"
+  },
+  "plugins": [
+    {
+      "name": "mr-marketer",
+      "source": {
+        "source": "local",
+        "path": "./dist/openai-marketplace/plugins/mr-marketer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

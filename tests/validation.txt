@@ -1,2 +1,2 @@
-PASS: plugin manifest parses; 12 skill folders with matching names, explicit invocation flag, constitution reference, QA gate; 5 core files.
-NOT RUN: Claude Code installation/runtime or LLM behavioral acceptance tests.
+PASS: manifest parses; 12 skill folders, invocation flags and constitution and QA references; 10 shared core files; portable build and ZIP integrity; repository-root marketplace resolves to generated plugin, all reference copies match.
+NOT RUN: installation/runtime or exhaustive LLM behavioral acceptance tests.
