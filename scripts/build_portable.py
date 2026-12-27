@@ -12,7 +12,21 @@ MODES = ("strategy", "critical", "brainstorm", "copywriter", "creative",
          "brand", "media-buyer", "analytics", "growth", "business", "seo", "run")
 CORE = ("constitution.md", "knowledge.md", "conflicts.md", "metrics.md", "sources.md",
         "short-form-content.md", "short-form-measurement.md", "content-positioning-and-conversion.md",
-        "youtube-strategy-and-packaging.md", "lesson-source-register.md")
+        "youtube-strategy-and-packaging.md", "lesson-source-register.md",
+        "brand-review-and-campaign-planning.md",
+        "competitive-and-prospecting-research.md",
+        "conversion-experience-and-experiments.md",
+        "creative-production-handoff.md",
+        "customer-evidence-and-planning.md",
+        "editorial-and-content-operations.md",
+        "marketing-supplement-source-register.md",
+        "measurement-and-decision-qa.md",
+        "offer-and-pricing.md",
+        "paid-ads-and-creative-qa.md",
+        "revenue-operations-and-retention.md",
+        "seo-and-site-discovery.md",
+        "lifecycle-messaging-and-launch.md",
+        "partnerships-community-and-sales.md")
 
 def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -70,7 +84,7 @@ def main():
     shutil.copytree(skills, plugin / "skills")
     manifest = {
         "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-        "name": "mr-marketer", "version": "1.1.0",
+        "name": "mr-marketer", "version": "1.2.0",
         "description": "Arabic marketing workflows with 12 skills and a shared knowledge core",
         "repository": "https://github.com/mosa0in/Mr-Marketer-OS",
         "extensions": {"com.openai": {"interface": {

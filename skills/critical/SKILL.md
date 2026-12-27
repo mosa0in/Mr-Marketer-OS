@@ -11,6 +11,8 @@ disable-model-invocation: true
 المهمة: $ARGUMENTS
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: مراجعة أدلة وخطة: `customer-evidence-and-planning.md`؛ تحليل اختبار وادعاء نتائج: `measurement-and-decision-qa.md`؛ موافقة وصوت وحملة: `brand-review-and-campaign-planning.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 المادة المراد تقييمها، معيار النجاح، سياقها، الأدلة والقيود.
 
 ## المنهجية

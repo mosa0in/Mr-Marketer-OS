@@ -8,6 +8,8 @@ description: "تحويل البيانات إلى تشخيص واختبارات �
 اقرأ من مجلد هذه المهارة ملفات `references/core/constitution.md` و`references/core/conflicts.md` و`references/core/knowledge.md` و`references/core/sources.md`؛ اقرأ `references/core/metrics.md` عند الحساب والتحليل. إذا لم تتوفر الملفات، لا تدّع تطبيقها. نفّذ هذه المهارة فقط عند طلبها صراحةً أو عند تفويض المنسق المركزي لها. المهمة هي طلب المستخدم الحالي.
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: تقرير/تتبع وتجربة: `measurement-and-decision-qa.md`؛ CRO وتفعيل وتسرب واجهة: `conversion-experience-and-experiments.md`؛ مقاييس CRM والاحتفاظ: `revenue-operations-and-retention.md`؛ إعلانات وتحقق event: `paid-ads-and-creative-qa.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 **سلاسل وتحويل:** عند العمل على التموضع، سلاسل المحتوى أو تحويل الجمهور إلى عملاء، اقرأ `content-positioning-and-conversion.md` من `core/` بالحزمة الأصلية أو `references/core/` من جذر المهارة المحمولة. لخطة YouTube طويلة أو الفكرة/الغلاف/العناوين أو قياس أدائها اقرأ `youtube-strategy-and-packaging.md` من نفس المجلد. اقرأ ما يخص الطلب فقط؛ لا تعِد فتح الموجز ولا تستبدل هدفًا فنيًا بهدف البيع.
 
 ملفات/بيانات، مصدر وفترة وعملة، هدف، تعريفات الأحداث، نطاق المقارنة، نافذة الإسناد.

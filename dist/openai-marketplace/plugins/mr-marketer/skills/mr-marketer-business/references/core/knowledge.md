@@ -39,3 +39,12 @@
 - `content-positioning-and-conversion.md`: هدف كل سلسلة، سبعة محاور تمايز، مرساة، هوك رغبة، دليل حقيقي، قياس وتجميع وتكييف.
 - `youtube-strategy-and-packaging.md`: جمهور النواة/العابر/الجديد، سوق/فكرة/تنفيذ، outlier مقابل خط أساس، بطاقة فكرة وتغليف قبل الإنتاج، مراجعة توقعات القياس.
 - `lesson-source-register.md`: Y01–Y07، نصوص كاملة وفريمات عينات، مع حدود الادعاءات. لا تجعل وصفات المدرّبين قواعد كمية مطلقة.
+
+## توسع تشغيلي 1.2.0 (مراجع منتقاة بحسب الطلب)
+- بحث العميل/تخطيط الموارد → customer-evidence-and-planning.md؛ تخطيط حملة/مراجعة صوت العلامة → brand-review-and-campaign-planning.md. تسعير/عرض → offer-and-pricing.md.
+- CRM وتأهيل واحتفاظ → revenue-operations-and-retention.md؛ تجربة تسجيل وCRO/تفعيل وpaywall → conversion-experience-and-experiments.md؛ تسلسلات بريد ورسائل وإطلاق → lifecycle-messaging-and-launch.md.
+- فحص منافسين وتأهيل prospects → competitive-and-prospecting-research.md؛ شراكات/مجتمع/إحالة/PR/مواد بيع → partnerships-community-and-sales.md. لا إذن اتصال أو رفع أو جمع بيانات من قراءة المرجع.
+- إعلانات مدفوعة وقياس أحداث وأصول الإعلان → paid-ads-and-creative-qa.md؛ قياس وتجارب وتقرير → measurement-and-decision-qa.md.
+- محتوى وتحرير وعمليات وجدولة → editorial-and-content-operations.md؛ تسليم لصاحب التصميم أو الفيديو/أصول متكررة → creative-production-handoff.md.
+- SEO/اكتشاف الموقع وAI search وقوائم تطبيقات → seo-and-site-discovery.md.
+- provenance والحدود: marketing-supplement-source-register.md. لا تقرأ كل مرجع لكل طلب؛ لا تضِف نموذجًا جديدًا أو إعادة مراحل معتمدة حين المطلوب تعديل صغير.

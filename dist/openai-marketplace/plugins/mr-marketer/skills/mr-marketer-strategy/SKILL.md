@@ -8,6 +8,8 @@ description: "تخطيط استراتيجي من التشخيص إلى النظ�
 اقرأ من مجلد هذه المهارة ملفات `references/core/constitution.md` و`references/core/conflicts.md` و`references/core/knowledge.md` و`references/core/sources.md`؛ اقرأ `references/core/metrics.md` عند الحساب والتحليل. إذا لم تتوفر الملفات، لا تدّع تطبيقها. نفّذ هذه المهارة فقط عند طلبها صراحةً أو عند تفويض المنسق المركزي لها. المهمة هي طلب المستخدم الحالي.
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: بحث عميل أو تخطيط موارد: `customer-evidence-and-planning.md`؛ حملة متكاملة: `brand-review-and-campaign-planning.md`؛ عروض أو تسعير أو وضع قرار: `offer-and-pricing.md`؛ منافسة أو بدائل أو فرص: `competitive-and-prospecting-research.md`؛ قنوات أو شراكات: `partnerships-community-and-sales.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 **سلاسل وتحويل:** عند العمل على التموضع، سلاسل المحتوى أو تحويل الجمهور إلى عملاء، اقرأ `content-positioning-and-conversion.md` من `core/` بالحزمة الأصلية أو `references/core/` من جذر المهارة المحمولة. لخطة YouTube طويلة أو الفكرة/الغلاف/العناوين أو قياس أدائها اقرأ `youtube-strategy-and-packaging.md` من نفس المجلد. اقرأ ما يخص الطلب فقط؛ لا تعِد فتح الموجز ولا تستبدل هدفًا فنيًا بهدف البيع.
 
 هدف تجاري، نموذج الإيراد، سوق، جمهور/صاحب قرار، عرض، موارد، قيود، مرحلة النمو، دليل متاح.

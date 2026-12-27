@@ -8,6 +8,8 @@ description: "تحسين محتوى البحث وإمكانية الاكتشاف
 اقرأ من مجلد هذه المهارة ملفات `references/core/constitution.md` و`references/core/conflicts.md` و`references/core/knowledge.md` و`references/core/sources.md`؛ اقرأ `references/core/metrics.md` عند الحساب والتحليل. إذا لم تتوفر الملفات، لا تدّع تطبيقها. نفّذ هذه المهارة فقط عند طلبها صراحةً أو عند تفويض المنسق المركزي لها. المهمة هي طلب المستخدم الحالي.
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: تدقيق لغة وموقع وSEO/AI/ASO/schema: `seo-and-site-discovery.md`؛ مقارنات/نية البحث: `competitive-and-prospecting-research.md`؛ صفحات/محتوى وبناء مسار: `editorial-and-content-operations.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 الموقع/البراند، اللغة، السوق، جمهور، نية بحث، صفحات وأدلة، هدف، بيانات Search Console إن وجدت.
 
 ## المنهجية

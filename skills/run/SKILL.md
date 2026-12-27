@@ -11,6 +11,8 @@ disable-model-invocation: true
 المهمة: $ARGUMENTS
 
 ## المدخلات
+مراجعة الطلب المتخصص: اختر أقرب وضع من الاثني عشر، وافتح فقط المرجع المرتبط في فهرس `knowledge.md` تحت core أو references/core. مثال: CRM→growth/business، تقييم إعلان→media-buyer/analytics، صفحات التحويل→growth، التسعير→business، رسائل→copywriter/growth، SEO→seo. لا تحمّل 53 مسارًا من المصدر أو تفترض أوامر منفصلة، لا تضف حلقات اعتمادات للمراجعات العادية.
+
 المطلوب، project/brand_id، قرارات معتمدة، أدلة، حدود التنفيذ.
 
 ## المنهجية

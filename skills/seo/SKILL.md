@@ -11,6 +11,8 @@ disable-model-invocation: true
 المهمة: $ARGUMENTS
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: تدقيق لغة وموقع وSEO/AI/ASO/schema: `seo-and-site-discovery.md`؛ مقارنات/نية البحث: `competitive-and-prospecting-research.md`؛ صفحات/محتوى وبناء مسار: `editorial-and-content-operations.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 الموقع/البراند، اللغة، السوق، جمهور، نية بحث، صفحات وأدلة، هدف، بيانات Search Console إن وجدت.
 
 ## المنهجية

@@ -11,3 +11,6 @@
 راجع lesson-source-register.md في مجلد النواة: 22 فيديو تعليميًا/مرجعًا بصريًا ومقال Kane Kallaway تمت مراجعته. كل إدخال يميز الملاحظة البصرية والصوت/النص، وادعاء المصدر، والقواعد المرشحة، وما لم يتحقق. لا يُستخدم رقم نتيجة بوصفه ضمانًا أو دليلًا لحملة، ولا تُنسخ أصول المدرّبين.
 
 - دفعة 27 ديسمبر 2026 YouTube: Y01–Y07 في `lesson-source-register.md` (Kallaway، Higgsfield، Pahuus، Sweat Equity، Galloway). النصوص موقّتة والفريمات منتقاة. الحالات والتوصيات ليست نتائج مدققة أو وثائق مزود حية.
+
+## 27 ديسمبر 2026 | مكتبات عمليات تسويقية إضافية
+سجل M01 (Anthropic Marketing 1.2.0، Apache 2.0) وM02 ([Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) 2.5.1، MIT، Copyright (c) 2025 Corey Haines) في `marketing-supplement-source-register.md`. النصوص والقواعد أصلية، التغطية متباينة؛ لا إعادة توزيع مراجعهم أو integrations أو سكربتات. لا تُفهم الأمثلة وعتبات الأداء والخصائص كمعلومات متحققة راهنًا.

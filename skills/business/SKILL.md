@@ -11,6 +11,8 @@ disable-model-invocation: true
 المهمة: $ARGUMENTS
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: تغليف وتسعير وعرض: `offer-and-pricing.md`؛ عملاء ووظائف وموارد وسيناريو: `customer-evidence-and-planning.md`؛ عمليات إيراد واحتفاظ: `revenue-operations-and-retention.md`؛ مواد بيع واتفاقات وشراكات: `partnerships-community-and-sales.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 نموذج العمل، منتجات، سعر، تكاليف وقدرة، أهداف مالية، فريق، مرحلة، أدلة.
 
 ## المنهجية

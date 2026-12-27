@@ -8,6 +8,8 @@ description: "بناء نظام اكتساب وتحويل واحتفاظ وإح�
 اقرأ من مجلد هذه المهارة ملفات `references/core/constitution.md` و`references/core/conflicts.md` و`references/core/knowledge.md` و`references/core/sources.md`؛ اقرأ `references/core/metrics.md` عند الحساب والتحليل. إذا لم تتوفر الملفات، لا تدّع تطبيقها. نفّذ هذه المهارة فقط عند طلبها صراحةً أو عند تفويض المنسق المركزي لها. المهمة هي طلب المستخدم الحالي.
 
 ## المدخلات
+**المراجع الإضافية عند الطلب المتخصص:** في `core/` أو `references/core/` من جذر المهارة المحمولة، افتح فقط المناسب: CRM وتأهيل واحتفاظ: `revenue-operations-and-retention.md`؛ CRO وتفعيل وlead funnel: `conversion-experience-and-experiments.md`؛ إطلاق أو سلسلة رسائل: `lifecycle-messaging-and-launch.md`؛ مجتمع وشراكة وإحالة وموارد: `partnerships-community-and-sales.md`؛ بحث prospects وبدائل: `competitive-and-prospecting-research.md`؛ test/measurement: `measurement-and-decision-qa.md`. لا تسردها جميعًا في الرد ولا تنفذ إجراءات خارجية أو مدفوعة لمجرد فتح المرجع.
+
 **سلاسل وتحويل:** عند العمل على التموضع، سلاسل المحتوى أو تحويل الجمهور إلى عملاء، اقرأ `content-positioning-and-conversion.md` من `core/` بالحزمة الأصلية أو `references/core/` من جذر المهارة المحمولة. لخطة YouTube طويلة أو الفكرة/الغلاف/العناوين أو قياس أدائها اقرأ `youtube-strategy-and-packaging.md` من نفس المجلد. اقرأ ما يخص الطلب فقط؛ لا تعِد فتح الموجز ولا تستبدل هدفًا فنيًا بهدف البيع.
 
 نموذج عمل، هدف نمو، مسار المستخدم، عرض، مصدر العملاء، CRM، موارد، قياسات وربحية وموافقات.
